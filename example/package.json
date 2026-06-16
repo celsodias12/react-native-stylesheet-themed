@@ -12,7 +12,7 @@
     "npm": "---------- ONLY USE YARN ----------"
   },
   "dependencies": {
-    "expo": "~47.0.9",
+    "expo": "~56.0.12",
     "expo-status-bar": "~1.4.2",
     "react": "18.1.0",
     "react-dom": "18.1.0",
